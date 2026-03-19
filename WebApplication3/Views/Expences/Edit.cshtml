@@ -1,0 +1,24 @@
+﻿@model WebApplication3.Models.Expence;
+
+<form asp-action="Edit" method="post">
+    <h1>Edit</h1>
+    <div>
+    <label class="form-label" asp-for="Id"></label>
+    <input  class="form-control" asp-for="Id"/>
+</div>
+    <div>
+        <label class="form-label" asp-for="Description"></label>
+        <input class="form-control" asp-for="Description" />
+    </div>
+    <div>
+        <label class="form-label" asp-for="Category"></label>
+        <input class="form-control" asp-for="Category" />
+    </div>
+    <div>
+        <label class="form-label" asp-for="Amount"></label>
+        <input class="form-control" asp-for="Amount" />
+    </div>
+    <button class="btn btn-primary">Update </button>
+    
+
+</form>
